@@ -1,0 +1,13 @@
+{
+  "lives": [
+    {
+      "name": "中日公开直播",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/namebuhtig/tvbox-/main/jp-live.m3u",
+      "playerType": 1,
+      "ua": "Mozilla/5.0",
+      "timeout": 20
+    }
+  ],
+  "sites": []
+}
